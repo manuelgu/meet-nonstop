@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-14T20:39:29.531Z",
+  "builtAt": "2026-12-21T11:41:07.266Z",
   "airports": 4093,
-  "articlesWithTable": 3344,
-  "routes": 53141,
-  "reciprocalRate": 0.847,
-  "droppedLinks": 2335,
+  "articlesWithTable": 3346,
+  "routes": 53320,
+  "reciprocalRate": 0.8468,
+  "droppedLinks": 2350,
   "basemap": {
     "rings": 288,
     "points": 9754,
